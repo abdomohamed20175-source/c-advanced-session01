@@ -1,0 +1,16 @@
+C:\Users\Lenovo\Desktop\C#.VS\Advanced\C# Advanced Session01\bin\Debug\net11.0\C# Advanced Session01.exe
+C:\Users\Lenovo\Desktop\C#.VS\Advanced\C# Advanced Session01\bin\Debug\net11.0\C# Advanced Session01.deps.json
+C:\Users\Lenovo\Desktop\C#.VS\Advanced\C# Advanced Session01\bin\Debug\net11.0\C# Advanced Session01.runtimeconfig.json
+C:\Users\Lenovo\Desktop\C#.VS\Advanced\C# Advanced Session01\bin\Debug\net11.0\C# Advanced Session01.runtimeconfig.dev.json
+C:\Users\Lenovo\Desktop\C#.VS\Advanced\C# Advanced Session01\bin\Debug\net11.0\C# Advanced Session01.dll
+C:\Users\Lenovo\Desktop\C#.VS\Advanced\C# Advanced Session01\bin\Debug\net11.0\C# Advanced Session01.pdb
+C:\Users\Lenovo\Desktop\C#.VS\Advanced\C# Advanced Session01\obj\Debug\net11.0\C# Advanced Session01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\C#.VS\Advanced\C# Advanced Session01\obj\Debug\net11.0\C# Advanced Session01.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\C#.VS\Advanced\C# Advanced Session01\obj\Debug\net11.0\C# Advanced Session01.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\C#.VS\Advanced\C# Advanced Session01\obj\Debug\net11.0\C# Advanced Session01.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\C#.VS\Advanced\C# Advanced Session01\obj\Debug\net11.0\C# Advanced Session01.dll
+C:\Users\Lenovo\Desktop\C#.VS\Advanced\C# Advanced Session01\obj\Debug\net11.0\refint\C# Advanced Session01.dll
+C:\Users\Lenovo\Desktop\C#.VS\Advanced\C# Advanced Session01\obj\Debug\net11.0\C# Advanced Session01.pdb
+C:\Users\Lenovo\Desktop\C#.VS\Advanced\C# Advanced Session01\obj\Debug\net11.0\C# Advanced Session01.genruntimeconfig.cache
+C:\Users\Lenovo\Desktop\C#.VS\Advanced\C# Advanced Session01\obj\Debug\net11.0\ref\C# Advanced Session01.dll
+C:\Users\Lenovo\Desktop\C#.VS\Advanced\C# Advanced Session01\obj\Debug\net11.0\C# Advan.484D32CE.Up2Date
